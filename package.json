@@ -1,0 +1,14 @@
+{
+  "name": "magpie-middleware-mcp-downgrade",
+  "version": "0.1.0",
+  "description": "Downgrade Anthropic MCP blocks (mcp_tool_use / mcp_tool_result) to standard tool_use / tool_result for upstreams that reject them (MiniMax, Kimi, …), as a magpie gateway middleware",
+  "type": "module",
+  "files": ["mcp-downgrade.middleware.js", "README.md"],
+  "keywords": ["magpie", "magpie-middleware", "anthropic", "mcp", "minimax", "glm", "kimi", "routing-group"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/QianLongGit/magpie-mcp-downgrade" },
+  "magpie": {
+    "middleware": "./mcp-downgrade.middleware.js",
+    "options": { "providers": ["minimax-cn"], "mode": "tool" }
+  }
+}
